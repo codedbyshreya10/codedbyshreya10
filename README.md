@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=codedbyshreya10" alt="codedbyshreya10" /></a> </p>
 
-- 🔭 I’m currently working on **Skill Gap Predictore**
+- 🔭 I’m currently working on **Skill Gap Predictor**
 
 - 🌱 I’m currently learning **SQL, Postgresql and Data pipelines**
 
